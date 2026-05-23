@@ -1,0 +1,13 @@
+.venv/
+.python/
+__pycache__/
+*.pyc
+.pytest_cache/
+output/*.epub
+output/*.md
+!output/.gitkeep
+input/*.pdf
+input/*.docx
+input/*.yml
+input/*.yaml
+!input/.gitkeep
